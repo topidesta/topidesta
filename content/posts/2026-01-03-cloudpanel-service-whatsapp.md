@@ -64,6 +64,7 @@ Dah selesai ... untuk service whatsapp, gw pake 8 service yang opensource. Berik
 | 17 | [Waxum](https://github.com/rsuppersahabatan/waxum) |  ✔️ |
 | 18 | [Whatomate](https://github.com/rsuppersahabatan/whatomate) |  ❌ |
 | 19 | [MultiWA](https://github.com/rsuppersahabatan/MultiWA) |  ❌ |
+| 20 | [Cuyara LITE](https://github.com/rsuppersahabatan/CUYARA-Lite) |  ❌ |
 
 
 <details>
